@@ -1,0 +1,115 @@
+{
+  "_meta": {
+    "style": "pixel art, 64x64, retro game style, limited palette, hard edges, no anti-aliasing, game icon",
+    "negative": "oversaturated, photorealistic, smooth gradient, 3D render, soft shadows, blur, noise, text, watermark, signature, realistic, high resolution, complex background",
+    "base_prompt": "pixel art {icon_name} icon, {color_scheme}, centered on transparent background, retro RPG game style, 64x64 pixels, sharp pixel edges"
+  },
+  "attack": {
+    "Strike": {
+      "prompt": "pixel art sword icon, silver blade, simple design, centered, transparent background",
+      "color_scheme": "silver and gray",
+      "controlnet": "sword_outline.png"
+    },
+    "Slash": {
+      "prompt": "pixel art claw slash icon, three scratch marks, action lines, transparent background",
+      "color_scheme": "red and orange",
+      "controlnet": "slash_outline.png"
+    },
+    "Pierce": {
+      "prompt": "pixel art arrow or spear icon, pointed tip, piercing motion, transparent background",
+      "color_scheme": "brown and gray",
+      "controlnet": "arrow_outline.png"
+    },
+    "Fire": {
+      "prompt": "pixel art fire flame icon, burning, simple flame shape, transparent background",
+      "color_scheme": "orange and red",
+      "controlnet": "flame_outline.png"
+    },
+    "Ice": {
+      "prompt": "pixel art ice crystal icon, frozen, snowflake shape, transparent background",
+      "color_scheme": "light blue and white",
+      "controlnet": "crystal_outline.png"
+    },
+    "Poison": {
+      "prompt": "pixel art poison droplet icon, venom drop, dripping, transparent background",
+      "color_scheme": "green and purple",
+      "controlnet": "drop_outline.png"
+    }
+  },
+  "defense": {
+    "Shield": {
+      "prompt": "pixel art shield icon, rounded shield, protective, centered, transparent background",
+      "color_scheme": "blue and silver",
+      "controlnet": "shield_outline.png"
+    },
+    "Armor": {
+      "prompt": "pixel art armor chestplate icon, metal armor, protective gear, transparent background",
+      "color_scheme": "gray and gold",
+      "controlnet": "armor_outline.png"
+    },
+    "Wall": {
+      "prompt": "pixel art brick wall icon, stone wall, sturdy defense, transparent background",
+      "color_scheme": "brown and gray",
+      "controlnet": "wall_outline.png"
+    },
+    "Regen": {
+      "prompt": "pixel art regeneration icon, healing cross or plus sign, gentle glow, transparent background",
+      "color_scheme": "green and white",
+      "controlnet": "cross_outline.png"
+    },
+    "Fortify": {
+      "prompt": "pixel art fortified shield icon, reinforced shield, extra protection layers, transparent background",
+      "color_scheme": "gold and red",
+      "controlnet": "fortify_outline.png"
+    }
+  },
+  "utility": {
+    "Move": {
+      "prompt": "pixel art right arrow icon, movement, directional, simple arrow shape, transparent background",
+      "color_scheme": "green and white",
+      "controlnet": "arrow_right_outline.png"
+    },
+    "Draw": {
+      "prompt": "pixel art draw card icon, hand holding card, card game action, transparent background",
+      "color_scheme": "purple and white",
+      "controlnet": "hand_card_outline.png"
+    },
+    "Energy": {
+      "prompt": "pixel art lightning bolt icon, energy, power, electric zap, transparent background",
+      "color_scheme": "yellow and white",
+      "controlnet": "lightning_outline.png"
+    },
+    "Heal": {
+      "prompt": "pixel art heart icon, healing, health restore, simple heart shape, transparent background",
+      "color_scheme": "red and pink",
+      "controlnet": "heart_outline.png"
+    },
+    "Discard": {
+      "prompt": "pixel art trash bin or X mark icon, discard, remove action, transparent background",
+      "color_scheme": "gray and red",
+      "controlnet": "trash_outline.png"
+    }
+  },
+  "special": {
+    "Random": {
+      "prompt": "pixel art dice or shuffle icon, random chance, luck, gambling, transparent background",
+      "color_scheme": "gold and white",
+      "controlnet": "dice_outline.png"
+    },
+    "Copy": {
+      "prompt": "pixel art duplicate icon, two overlapping squares, copy action, transparent background",
+      "color_scheme": "blue and white",
+      "controlnet": "copy_outline.png"
+    },
+    "Destroy": {
+      "prompt": "pixel art explosion or broken pieces icon, destroy, break apart, transparent background",
+      "color_scheme": "red and dark gray",
+      "controlnet": "explosion_outline.png"
+    },
+    "Upgrade": {
+      "prompt": "pixel art upward arrow with sparkle icon, upgrade, enhance, improve, transparent background",
+      "color_scheme": "gold and white",
+      "controlnet": "upgrade_outline.png"
+    }
+  }
+}

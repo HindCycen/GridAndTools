@@ -1,0 +1,33 @@
+# GridAndTools — 美术生成管线依赖
+# 安装: pip install -r requirements.txt
+
+# === 核心 ===
+torch>=2.0.0
+torchvision>=0.15.0
+numpy>=1.24.0
+pillow>=10.0.0
+
+# === Stable Diffusion (可选，本地生成用) ===
+# diffusers>=0.25.0
+# transformers>=4.36.0
+# accelerate>=0.25.0
+# safetensors>=0.4.0
+# xformers>=0.0.24  # Windows 需 pip install xformers
+# peft>=0.7.0        # LoRA 支持
+
+# === ControlNet ===
+# controlnet-aux>=0.0.7  # Canny, Lineart, OpenPose 等预处理器
+
+# === AnimateDiff (动画帧) ===
+# animatediff>=0.1.0
+
+# === 像素艺术专用 ===
+# pixel-art-diffusion  # 需从 HuggingFace 手动安装
+
+# === 工具 ===
+# opencv-python>=4.8.0  # 边缘检测等
+# scikit-image>=0.22.0  # 图像处理
+# scipy>=1.11.0         # 颜色量化
+
+# === ComfyUI (可选，图形化工作流) ===
+# 单独安装: git clone https://github.com/comfyanonymous/ComfyUI.git

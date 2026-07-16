@@ -1,0 +1,52 @@
+{
+  "name": "GridAndGroves 32-Color Palette",
+  "description": "基于 Slay the Spire + Celeste 风格融合的 32 色调色板",
+  "colors": {
+    "skin": {
+      "light": "#F0C9A0",
+      "base": "#D4A574",
+      "dark": "#B8845A",
+      "shadow": "#8A6040"
+    },
+    "metal": {
+      "light": "#C0C0C0",
+      "base": "#909090",
+      "dark": "#606060",
+      "shadow": "#383838"
+    },
+    "cloth": {
+      "red": "#C04040",
+      "blue": "#4060C0",
+      "green": "#40A060",
+      "purple": "#8040C0",
+      "brown": "#8A6040",
+      "dark": "#404040"
+    },
+    "magic": {
+      "fire": "#E08020",
+      "ice": "#40A0E0",
+      "poison": "#60C040",
+      "holy": "#E0E060",
+      "dark": "#8020A0",
+      "arcane": "#6080E0"
+    },
+    "ui": {
+      "bg_dark": "#1A1A2E",
+      "bg_medium": "#2A2A4E",
+      "bg_light": "#3A3A5E",
+      "accent_gold": "#E0B040",
+      "accent_silver": "#A0A0C0",
+      "text_primary": "#F0F0F0",
+      "text_secondary": "#A0A0B0",
+      "health_red": "#D04040"
+    },
+    "shadows": {
+      "darkest": "#0A0A10",
+      "dark": "#181820",
+      "mid": "#282838",
+      "light": "#3A3A4A"
+    }
+  },
+  "total_count": 32,
+  "notes": "所有生成的美术资源最终应量化到这个调色板范围内"
+}
